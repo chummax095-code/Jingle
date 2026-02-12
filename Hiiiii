@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day ❤️ Sana</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <!-- Flowers decoration -->
+            <div class="flowers top-left">
+                <span class="flower">🌹</span>
+                <span class="flower">🌺</span>
+                <span class="flower">🌸</span>
+            </div>
+            
+            <div class="flowers top-right">
+                <span class="flower">🌼</span>
+                <span class="flower">🌻</span>
+                <span class="flower">🌷</span>
+            </div>
+
+            <!-- Main Content -->
+            <div class="card-content">
+                <h1 class="title">Happy Valentine's Day ❤️</h1>
+                <h2 class="name">Sana</h2>
+                
+                <div class="message">
+                    <p class="message-line">I just wanted you to know how special you are to me.</p>
+                    
+                    <p class="message-line">Feels like I've known you a lifetime already - keep giving me a headache.</p>
+                    
+                    <p class="message-line">You make my days brighter, my smiles bigger, and my heart happier.</p>
+                    
+                    <p class="message-line">I'm really grateful for you.</p>
+                </div>
+            </div>
+
+            <!-- Bottom Flowers decoration -->
+            <div class="flowers bottom-left">
+                <span class="flower">💐</span>
+                <span class="flower">🌹</span>
+                <span class="flower">🌺</span>
+            </div>
+            
+            <div class="flowers bottom-right">
+                <span class="flower">🌸</span>
+                <span class="flower">🌼</span>
+                <span class="flower">💐</span>
+            </div>
+
+            <!-- Heart animation -->
+            <div class="hearts">
+                <span class="floating-heart">💕</span>
+                <span class="floating-heart">💕</span>
+                <span class="floating-heart">💕</span>
+                <span class="floating-heart">💕</span>
+                <span class="floating-heart">💕</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
